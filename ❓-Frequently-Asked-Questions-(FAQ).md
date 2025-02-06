@@ -12,13 +12,13 @@ LiveSync supports two authentication methods:
 - **auth-password** → Uses a standard username and password.  
 - **auth-sshKey** → Uses an SSH key pair for secure authentication.  
 
-See the [SSH Key Authentication Guide](https://github.com/a-gior/LiveSync/wiki/SSH-Key-Authentication) for setup instructions.  
+See the [SSH Key Authentication Guide](https://github.com/a-gior/LiveSync/wiki/%F0%9F%94%90-Using-SSH-Key-Authentication) for setup instructions.  
 
 ---
 
 ### 🔹 **How does LiveSync handle file changes?**  
 LiveSync lets you define how different file events (save, open, rename, delete, etc.) are handled using **check**, **check&action**, **action**, or **none**.  
-For details, see [Event Handling Configuration](https://github.com/a-gior/LiveSync/wiki/Event-Handling).  
+For details, see [Event Handling Configuration](https://github.com/a-gior/LiveSync/wiki/%E2%9A%A1Event-Handling-&-Sync-Configuration).  
 
 ---
 
@@ -38,7 +38,7 @@ Yes! You can use:
 - **LiveSync Tree View → Click upload/download icons**  
 - **Run Commands via Command Palette (`Ctrl+Shift+P`)**  
 
-See [Explorer & Tree View Commands](https://github.com/a-gior/LiveSync/wiki/Explorer-Commands) for more.  
+See [Explorer & Tree View Commands](https://github.com/a-gior/LiveSync/wiki/%F0%9F%96%B1%EF%B8%8F-Explorer-Context-Menu-Commands) for more.  
 
 ---
 
@@ -49,7 +49,7 @@ It depends on your **actionOnSave** setting:
 - `"check"` → Only checks for changes.  
 - `"none"` → No action is taken.  
 
-See [Event Handling](https://github.com/a-gior/LiveSync/wiki/Event-Handling) for details.  
+See [Event Handling](https://github.com/a-gior/LiveSync/wiki/%E2%9A%A1Event-Handling-&-Sync-Configuration) for details.  
 
 ---
 
