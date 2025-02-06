@@ -35,13 +35,13 @@ Each file or folder in the tree view is marked with an **icon** indicating its s
 Right-clicking on a file or folder provides several options:  
 
 ### **File Actions**  
-- 📥 **Download** → Fetch the remote file and replace the local one.  **Safety Check**: This action performs the check detailed in the [Event Handling](#)
-- 📤 **Upload** → Send the local file to the remote server.  
+- 📥 **Download** → Fetch the remote file and replace the local one. (for **Safety Check**, check [Event Handling](#))
+- 📤 **Upload** → Send the local file to the remote server. (for **Safety Check**, check [Event Handling](#))
 - 🔍 **Compare with Remote** → Show a side-by-side diff of the local and remote versions.  
 
 ### **Folder Actions**  
-- 📥 **Download Folder** → Download all remote files inside the selected folder.  
-- 📤 **Upload Folder** → Upload all local files in the selected folder.  
+- 📥 **Download Folder** → Download all remote files inside the selected folder. (without **Safety Check**)
+- 📤 **Upload Folder** → Upload all local files in the selected folder.  (without **Safety Check**)
 - 🔄 **Refresh Differences** → Recalculate sync differences for this folder.  
 
 ### **Global Actions**  
@@ -62,7 +62,7 @@ To sync changes, simply use the **upload/download** options from the context men
 
 ### **Automatic Syncing (Optional)**  
 LiveSync allows you to configure automatic sync behaviors using the **action settings** (e.g., `actionOnSave`, `actionOnDelete`).  
-See **[Configuration Settings](https://github.com/a-gior/LiveSync/wiki/Configuration-Settings)** for more details.  
+See **[Configuration Settings](https://github.com/a-gior/LiveSync/wiki/%E2%9A%99%-Configuration)** for more details.  
 
 ---
 
