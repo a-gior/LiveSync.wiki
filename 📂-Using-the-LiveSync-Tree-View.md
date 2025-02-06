@@ -23,10 +23,10 @@ Each file or folder in the tree view is marked with an **icon** indicating its s
 
 | Icon | Status | Description |
 |------|--------|-------------|
-| 🟩 **A** | Added | The file exists only in the local workspace. |
-| 🔵 **M** | Modified | The file exists on both local and remote but has different content. |
-| ⚪ **U** | Unchanged | The file is identical on both local and remote. |
-| 🔴 **R** | Removed | The file exists only on the remote server. |
+| **A** | Added | The file exists only in the local workspace. |
+| **M** | Modified | The file exists on both local and remote but has different content. |
+| **U** | Unchanged | The file is identical on both local and remote. |
+| **R** | Removed | The file exists only on the remote server. |
 
 ---
 
