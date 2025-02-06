@@ -35,7 +35,7 @@ Each file or folder in the tree view is marked with an **icon** indicating its s
 Right-clicking on a file or folder provides several options:  
 
 ### **File Actions**  
-- 📥 **Download** → Fetch the remote file and replace the local one.  
+- 📥 **Download** → Fetch the remote file and replace the local one.  **Safety Check**: This action performs the check detailed in the [Event Handling](#)
 - 📤 **Upload** → Send the local file to the remote server.  
 - 🔍 **Compare with Remote** → Show a side-by-side diff of the local and remote versions.  
 
