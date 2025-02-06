@@ -14,20 +14,20 @@ You can configure LiveSync using either:
 
 LiveSync provides an intuitive **Configuration Panel** to set up your connection without manually editing JSON files.
 
-### **Steps to Configure:**
+### **Steps to Configure**
 1. Open **Command Palette** (`Ctrl+Shift+P` / `Cmd+Shift+P` on Mac).
 2. Search for **LiveSync: Open Configuration Panel** and select it.
 3. Fill in your **remote server details** (hostname, port, username, authentication method, etc.).
 4. *(Optional)* Click **Test Connection** to verify connectivity.
 5. Click **Save** to apply the configuration.
 
-### **Alternative Access:**
+### **Alternative Access**
 - You can also open the Configuration Panel by clicking on the **LiveSync icon in the status bar**.
 
-📷 **Example Configuration Panel:**
+📷 **Example Configuration Panel**
 ![LiveSync Configuration Panel](documentation/screenshots/configuration_panel_remote_server.png)
 
-📷 **Example Status Bar Icon:**
+📷 **Example Status Bar Icon**
 ![LiveSync Status Bar](documentation/screenshots/status_bar_icon.png)
 
 ---
@@ -36,12 +36,12 @@ LiveSync provides an intuitive **Configuration Panel** to set up your connection
 
 If you prefer, you can manually define the configuration in `.vscode/settings.json`.
 
-### **Steps to Configure:**
+### **Steps to Configure**
 1. Open **VS Code Settings** (`Ctrl+,` / `Cmd+,` on Mac).
 2. Search for `LiveSync`.
 3. Fill in the required fields, or open `.vscode/settings.json` and manually add your configuration.
 
-### **Example Configuration:**
+### **Example Configuration**
 ```json
 {
     "LiveSync.hostname": "your.server.com",
