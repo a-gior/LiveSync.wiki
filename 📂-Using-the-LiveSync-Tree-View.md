@@ -13,7 +13,7 @@ If it doesn’t appear, enable it manually:
 3. Find **LiveSync** under the Explorer section and click to enable it.  
 
 📷 **Example: LiveSync Tree View**  
-[![LiveSync Tree View](https://raw.githubusercontent.com/a-gior/LiveSync/main/docs/screenshots/tree_view_folder_unchanged.png)  ](https://github.com/a-gior/LiveSync/blob/main/documentation/screenshots/tree_view_folder_unchanged.png)
+![LiveSync Tree View](https://raw.githubusercontent.com/a-gior/LiveSync/main/docs/screenshots/tree_view_folder_unchanged.png)  
 
 ---
 
@@ -23,10 +23,10 @@ Each file or folder in the tree view is marked with an **icon** indicating its s
 
 | Icon | Status | Description |
 |------|--------|-------------|
-| ✅ | Unchanged | The file is identical on both local and remote. |
-| ✨ | Added | The file exists only on the local workspace. |
-| 🔄 | Modified | The file exists on both sides but has different content. |
-| ❌ | Removed | The file exists only on the remote server. |
+| 🟩 **A** | Added | The file exists only in the local workspace. |
+| 🔵 **M** | Modified | The file exists on both local and remote but has different content. |
+| ⚪ **U** | Unchanged | The file is identical on both local and remote. |
+| 🔴 **R** | Removed | The file exists only on the remote server. |
 
 ---
 
