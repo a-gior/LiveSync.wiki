@@ -32,8 +32,6 @@ Once installed, follow these guides to set up and start using LiveSync:
 - [Using the Tree View](https://github.com/a-gior/LiveSync/wiki/%F0%9F%93%82-Using-the-Tree-View)
 - [Explorer Commands](https://github.com/a-gior/LiveSync/wiki/%F0%9F%96%B1%EF%B8%8F-Explorer-Context-Menu-Commands)
 
-If you encounter any issues, check out the [Troubleshooting](https://github.com/a-gior/LiveSync/wiki/Troubleshooting) section.
-
 ---
 
 ## ❓ Need Help?
