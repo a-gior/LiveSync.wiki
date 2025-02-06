@@ -69,9 +69,7 @@ Try these troubleshooting steps:
 1. **Check Logs** → Run `LiveSync: Show Logs` in the Command Palette.  
 2. **Test Connection** → Run `LiveSync: Test Connection` to verify server access.  
 3. **Check Settings** → Ensure `.vscode/settings.json` is correctly configured.  
-4. **Restart VS Code** → Sometimes, a restart helps apply changes.  
-
-See [Troubleshooting](https://github.com/a-gior/LiveSync/wiki/Troubleshooting) for more tips.  
+4. **Restart VS Code** → Sometimes, a restart helps apply changes.   
 
 ---
 
