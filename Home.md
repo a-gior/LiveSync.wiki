@@ -18,12 +18,12 @@ LiveSync is a VS Code extension that allows you to **synchronize a local workspa
 ## 📖 Wiki Sections
 
 ### 🔧 **Installation & Setup**
-- [Installation Guide](https://github.com/a-gior/LiveSync/wiki/🛠-Installation)
-- [Configuration Options](https://github.com/a-gior/LiveSync/wiki/⚙-Configuration)
+- [Installation Guide](https://github.com/a-gior/LiveSync/wiki/%F0%9F%9B%A0%EF%B8%8FInstallation)
+- [Configuration Options](https://github.com/a-gior/LiveSync/wiki/%E2%9A%99%EF%B8%8FConfiguration)
 
 ### 🚀 **Usage & Features**
 - [Event Handling & Sync Configuration](https://github.com/a-gior/LiveSync/wiki/%E2%9A%A1Event-Handling-&-Sync-Configuration)
-- [Using the Tree View](https://github.com/a-gior/LiveSync/wiki/Tree-View)
+- [Using the Tree View](https://github.com/a-gior/LiveSync/wiki/%F0%9F%93%82-Using-the-Tree-View)
 - [Explorer & Tree View Commands](https://github.com/a-gior/LiveSync/wiki/Commands)
 
 ### ❓ **Troubleshooting & FAQs**
