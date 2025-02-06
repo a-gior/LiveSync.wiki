@@ -13,7 +13,7 @@ If it doesn’t appear, enable it manually:
 3. Find **LiveSync** under the Explorer section and click to enable it.  
 
 📷 **Example: LiveSync Tree View**  
-![LiveSync Tree View](https://raw.githubusercontent.com/a-gior/LiveSync/main/docs/screenshots/tree_view_folder_unchanged.png)  
+![LiveSync Tree View](https://github.com/a-gior/LiveSync/blob/main/documentation/screenshots/tree_view_folder_unchanged.png)  
 
 ---
 
