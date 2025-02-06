@@ -1,5 +1,3 @@
-# 🛠️ Installation
-
 LiveSync is a **VS Code extension** that enables seamless synchronization between your local workspace and a remote server.
 
 ## 📥 Install from VS Code Marketplace
