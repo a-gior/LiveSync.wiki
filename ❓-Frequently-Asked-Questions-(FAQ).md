@@ -3,7 +3,7 @@ This FAQ covers common questions and troubleshooting tips for **LiveSync**. If y
 ---
 
 ### 🔹 **How do I configure LiveSync?**  
-You can configure LiveSync using the **Configuration Panel** (`Ctrl+Shift+P` → LiveSync: Open Configuration Panel) or by manually editing `.vscode/settings.json`. See the [Setup Guide](https://github.com/a-gior/LiveSync/wiki/Setup) for detailed instructions.  
+You can configure LiveSync using the **Configuration Panel** (`Ctrl+Shift+P` → LiveSync: Open Configuration Panel) or by manually editing `.vscode/settings.json`. See the [Configuration](https://github.com/a-gior/LiveSync/wiki/%E2%9A%99%EF%B8%8FConfiguration) for detailed instructions.  
 
 ---
 
