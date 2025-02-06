@@ -1,34 +1,46 @@
-# Welcome to LiveSync
+# LiveSync Wiki
 
-LiveSync is a VS Code extension that allows you to seamlessly synchronize your local workspace with a remote directory via SSH/SFTP. Designed for developers who frequently work on remote servers, LiveSync ensures your local and remote files stay in sync based on customizable settings.
+Welcome to the **LiveSync** wiki! This is the official documentation for setting up, configuring, and using the LiveSync extension for VS Code.
 
-## 🚀 Key Features
-- **One-way synchronization** → Keep your remote workspace updated with local changes.
-- **Customizable sync rules** → Choose how different events (create, delete, move, save, open) are handled.
-- **Tree view for differences** → Easily see and manage differences between local and remote files.
-- **Explorer & Tree View Commands** → Upload, Download, Refresh Differences, Show Diff directly from VS Code.
-- **Glob pattern ignore list** → Exclude specific files and folders from syncing.
-- **Status bar integration** → Quick access to LiveSync settings and sync status.
+## 📌 About LiveSync
+LiveSync is a VS Code extension that allows you to **synchronize a local workspace with a remote server**, enabling real-time file updates and better development workflows. 
 
-## 🛠️ Getting Started
-LiveSync requires a remote server with SSH access. To set up LiveSync, follow these steps:
-
-1. **[[Install the Extension](https://github.com/a-gior/LiveSync/wiki/Installation)](https://github.com/a-gior/LiveSync/wiki/Installation)** → Get LiveSync from the VS Code Marketplace.
-2. **[[Configure Sync Settings](https://github.com/a-gior/LiveSync/wiki/Configuration)](https://github.com/a-gior/LiveSync/wiki/Configuration)** → Use the Configuration Panel or manually edit `.vscode/settings.json`.
-3. **[[Start Syncing](https://github.com/a-gior/LiveSync/wiki/Usage-Guide)](https://github.com/a-gior/LiveSync/wiki/Usage-Guide)** → Use the tree view or explorer commands to upload/download files.
-
-For detailed instructions, check the [[full documentation](https://github.com/a-gior/LiveSync/wiki)](https://github.com/a-gior/LiveSync/wiki).
-
-## 📖 Documentation
-- **[[Installation](https://github.com/a-gior/LiveSync/wiki/Installation)](https://github.com/a-gior/LiveSync/wiki/Installation)**
-- **[[Configuration](https://github.com/a-gior/LiveSync/wiki/Configuration)](https://github.com/a-gior/LiveSync/wiki/Configuration)**
-- **[[Features](https://github.com/a-gior/LiveSync/wiki/Features)](https://github.com/a-gior/LiveSync/wiki/Features)**
-- **[[Usage Guide](https://github.com/a-gior/LiveSync/wiki/Usage-Guide)](https://github.com/a-gior/LiveSync/wiki/Usage-Guide)**
-- **[[Troubleshooting](https://github.com/a-gior/LiveSync/wiki/Troubleshooting)](https://github.com/a-gior/LiveSync/wiki/Troubleshooting)**
-- **[[Advanced Settings](https://github.com/a-gior/LiveSync/wiki/Advanced-Settings)](https://github.com/a-gior/LiveSync/wiki/Advanced-Settings)**
-
-## 🛠 Contribute & Support
-If you encounter issues or want to contribute, check out the [[Contributing Guide](https://github.com/a-gior/LiveSync/wiki/Contributing)](https://github.com/a-gior/LiveSync/wiki/Contributing) or submit an issue in the [[GitHub repository](https://github.com/a-gior/LiveSync/issues)](https://github.com/a-gior/LiveSync/issues).
+### Key Features:
+- **One-way synchronization** → Sync files and folders between local and remote.
+- **Customizable event handling** → Define how file operations (create, delete, move, open, save) are processed.
+- **Tree View Differences** → View changes between local and remote in a structured tree view.
+- **Explorer & Tree View Commands** → Upload, download, refresh differences, and show file diffs directly from VS Code.
+- **Configurable ignore patterns** → Specify which files and folders to ignore using glob patterns.
+- **Easy configuration** → Set up LiveSync using the built-in **Configuration Panel** or manually via `.vscode/settings.json`.
 
 ---
-Start syncing efficiently with LiveSync! 🚀
+
+## 📖 Wiki Sections
+
+### 🔧 **Installation & Setup**
+- [Installation Guide](https://github.com/a-gior/LiveSync/wiki/Installation)
+- [Configuration Options](https://github.com/a-gior/LiveSync/wiki/Configuration)
+
+### 🚀 **Usage & Features**
+- [How to Sync Files](https://github.com/a-gior/LiveSync/wiki/Usage)
+- [Using the Tree View](https://github.com/a-gior/LiveSync/wiki/Tree-View)
+- [Explorer & Tree View Commands](https://github.com/a-gior/LiveSync/wiki/Commands)
+
+### ❓ **Troubleshooting & FAQs**
+- [Common Issues & Fixes](https://github.com/a-gior/LiveSync/wiki/Troubleshooting)
+- [Frequently Asked Questions](https://github.com/a-gior/LiveSync/wiki/FAQ)
+
+---
+
+## 💡 Getting Started
+1. **Install the extension** from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=a-gior.livesync).
+2. **Configure your remote connection** using the **Configuration Panel** or `.vscode/settings.json`.
+3. **Sync your workspace** and start working with live updates between local and remote.
+4. Use the **Tree View** and **Explorer commands** to manage file transfers easily.
+
+---
+
+## ❗ Support & Feedback
+If you encounter any issues or have feature requests, please open an issue on the **[GitHub Issues page](https://github.com/a-gior/LiveSync/issues)**.
+
+Happy coding with LiveSync! 🚀
