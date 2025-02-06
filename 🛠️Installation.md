@@ -28,9 +28,9 @@ To manually check for updates:
 ## 🔧 Next Steps
 
 Once installed, follow these guides to set up and start using LiveSync:
-- [Configuration](https://github.com/a-gior/LiveSync/wiki/Configuration)
-- [Using the Tree View](https://github.com/a-gior/LiveSync/wiki/Tree-View)
-- [Explorer & Tree View Commands](https://github.com/a-gior/LiveSync/wiki/Commands)
+- [Configuration](https://github.com/a-gior/LiveSync/wiki/%E2%9A%99%EF%B8%8FConfiguration)
+- [Using the Tree View](https://github.com/a-gior/LiveSync/wiki/%F0%9F%93%82-Using-the-Tree-View)
+- [Explorer Commands](https://github.com/a-gior/LiveSync/wiki/%F0%9F%96%B1%EF%B8%8F-Explorer-Context-Menu-Commands)
 
 If you encounter any issues, check out the [Troubleshooting](https://github.com/a-gior/LiveSync/wiki/Troubleshooting) section.
 
