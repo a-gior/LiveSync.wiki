@@ -22,13 +22,10 @@ LiveSync provides an intuitive **Configuration Panel** to set up your connection
 5. Click **Save** to apply the configuration.
 
 ### **Alternative Access**
-- You can also open the Configuration Panel by clicking on the **LiveSync icon in the status bar**.
+- You can also open the Configuration Panel by clicking on the **LiveSync icon in the status bar**. ![LiveSync Status Bar](https://github.com/a-gior/LiveSync/blob/main/documentation/screenshots/status_bar_livesync_config.png)
 
 📷 **Example Configuration Panel**
-![LiveSync Configuration Panel](https://raw.githubusercontent.com/a-gior/LiveSync/main/docs/screenshots/configuration_panel_remote_server.png)
-
-📷 **Example Status Bar Icon**
-![LiveSync Status Bar](https://raw.githubusercontent.com/a-gior/LiveSync/main/docs/screenshots/status_bar_icon.png)
+![LiveSync Configuration Panel](https://github.com/a-gior/LiveSync/blob/main/documentation/screenshots/configuration_panel_remote_server.png)
 
 
 ---
