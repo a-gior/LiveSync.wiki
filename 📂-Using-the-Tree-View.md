@@ -62,7 +62,7 @@ To sync changes, simply use the **upload/download** options from the context men
 
 ### **Automatic Syncing (Optional)**  
 LiveSync allows you to configure automatic sync behaviors using the **action settings** (e.g., `actionOnSave`, `actionOnDelete`).  
-See **[Configuration Settings](https://github.com/a-gior/LiveSync/wiki/%E2%9A%99%-Configuration)** for more details.  
+See **[Configuration Settings](https://github.com/a-gior/LiveSync/wiki/%E2%9A%99%-Configuration)** or **[Event Handling](https://github.com/a-gior/LiveSync/wiki/%E2%9A%A1Event-Handling-&-Sync-Configuration)** for more details.  
 
 ---
 
