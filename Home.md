@@ -20,7 +20,7 @@ LiveSync is a VS Code extension that allows you to **synchronize a local workspa
 ### 🔧 **Installation & Setup**
 - [Installation Guide](https://github.com/a-gior/LiveSync/wiki/%F0%9F%9B%A0%EF%B8%8FInstallation)
 - [Configuration Options](https://github.com/a-gior/LiveSync/wiki/%E2%9A%99%EF%B8%8FConfiguration)
-- [SSH Key Authentication](https://github.com/a-gior/LiveSync/wiki/%F0%9F%94%90-Using-SSH-Key-Authentication-in-LiveSync)
+- [SSH Key Authentication](https://github.com/a-gior/LiveSync/wiki/%F0%9F%94%90-Using-SSH-Key-Authentication)
 
 ### 🚀 **Usage & Features**
 - [Event Handling & Sync Configuration](https://github.com/a-gior/LiveSync/wiki/%E2%9A%A1Event-Handling-&-Sync-Configuration)
