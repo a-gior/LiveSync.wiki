@@ -8,4 +8,4 @@
 - [📂 Using the Tree View](https://github.com/a-gior/LiveSync/wiki/%F0%9F%93%82-Using-the-Tree-View)
 - [🖱️ Explorer Context Menu Commands](https://github.com/a-gior/LiveSync/wiki/%F0%9F%96%B1%EF%B8%8F-Explorer-Context-Menu-Commands)
 
-## ❓ [Frequently Asked Questions (FAQ)](https://github.com/a-gior/LiveSync/wiki/%E2%9D%93-Frequently-Asked-Questions-(FAQ))
+## ❓ [FAQ](https://github.com/a-gior/LiveSync/wiki/%E2%9D%93-Frequently-Asked-Questions-(FAQ))
