@@ -42,13 +42,21 @@ If you prefer, you can manually define the configuration in `.vscode/settings.js
 ### **Example Configuration**
 ```json
 {
-    "LiveSync.hostname": "your.server.com",
-    "LiveSync.port": 22,
-    "LiveSync.username": "your-username",
-    "LiveSync.authMethod": "auth-password", // or "auth-sshKey"
-    "LiveSync.password": "your-password",
-    "LiveSync.privateKeyPath": "/path/to/private-key",
-    "LiveSync.remotePath": "/var/www/project",
-    "LiveSync.actionOnSave": "check&save",
-    "LiveSync.ignoreList": [".git", "node_modules"]
+  "LiveSync.hostname": "your.remote.server",
+  "LiveSync.port": 22,
+  "LiveSync.username": "your-username",
+  "LiveSync.authMethod": "auth-password", 
+  "LiveSync.password": "your-password",
+  "LiveSync.privateKeyPath": "",
+  "LiveSync.passphrase": "",
+  "LiveSync.remotePath": "/remote/path/to/sync",
+  "LiveSync.actionOnUpload": "check&upload",
+  "LiveSync.actionOnDownload": "check&download",
+  "LiveSync.actionOnSave": "check&save",
+  "LiveSync.actionOnDelete": "none",
+  "LiveSync.actionOnMove": "check&move",
+  "LiveSync.actionOnCreate": "create",
+  "LiveSync.actionOnOpen": "check&download",
+  "LiveSync.ignoreList": [".git", "node_modules", ".vscode"]
 }
+```
