@@ -1,5 +1,3 @@
-# 📖 LiveSync Wiki
-
 ## 🔧 Installation & Setup
 - [🛠️ Installation Guide](https://github.com/a-gior/LiveSync/wiki/%F0%9F%9B%A0%EF%B8%8FInstallation)
 - [⚙️ Configuration Options](https://github.com/a-gior/LiveSync/wiki/%E2%9A%99%EF%B8%8FConfiguration)
