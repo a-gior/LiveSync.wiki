@@ -67,4 +67,4 @@ See **[Configuration Settings](https://github.com/a-gior/LiveSync/wiki/%E2%9A%99
 ---
 
 ## 🎯 **Next Steps**  
-Now that you know how to use the tree view, check out **[Explorer View Commands](https://github.com/a-gior/LiveSync/wiki/Explorer-View-Commands)** for additional ways to sync files directly from VS Code’s file explorer! 🚀  
+Now that you know how to use the tree view, check out **[Explorer View Commands](https://github.com/a-gior/LiveSync/wiki/%F0%9F%96%B1%EF%B8%8F-Explorer-Context-Menu-Commands)** for additional ways to sync files directly from VS Code’s file explorer! 🚀  
