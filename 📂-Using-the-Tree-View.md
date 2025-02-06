@@ -35,8 +35,8 @@ Each file or folder in the tree view is marked with an **icon** indicating its s
 Right-clicking on a file or folder provides several options:  
 
 ### **File Actions**  
-- 📥 **Download** → Fetch the remote file and replace the local one. (for **Safety Check**, check [Event Handling](#))
-- 📤 **Upload** → Send the local file to the remote server. (for **Safety Check**, check [Event Handling](#))
+- 📥 **Download** → Fetch the remote file and replace the local one. (for **Safety Check**, check [Event Handling](https://github.com/a-gior/LiveSync/wiki/%E2%9A%A1Event-Handling-&-Sync-Configuration))
+- 📤 **Upload** → Send the local file to the remote server. (for **Safety Check**, check [Event Handling](https://github.com/a-gior/LiveSync/wiki/%E2%9A%A1Event-Handling-&-Sync-Configuration))
 - 🔍 **Compare with Remote** → Show a side-by-side diff of the local and remote versions.  
 
 ### **Folder Actions**  
