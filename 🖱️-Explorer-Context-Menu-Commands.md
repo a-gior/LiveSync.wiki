@@ -1,24 +1,37 @@
-LiveSync integrates with **VS Code’s Explorer** so you can **sync files and folders** directly without opening the Tree View.
-
-## **📌 Available Commands**
-Right-click any file or folder in the **Explorer** to access LiveSync commands.
-
-### **File Actions**
-- 📥 **Download File** → Fetch the remote file and replace the local one *(performs checks if enabled in settings)*.  
-- 📤 **Upload File** → Send the local file to the remote server *(performs checks if enabled in settings)*.  
-- 🔍 **Show Diff** → Show a side-by-side diff of the local and remote versions.  
-- 🔄 **Refresh Differences in Tree View** → Update the LiveSync Tree View for the selected file.  
-
-### **Folder Actions**
-- 📥 **Download Folder** → Fetch the remote folder and replace the local one.  
-- 📤 **Upload Folder** → Upload the local folder and sync it with the remote server.  
-- 🔄 **Refresh Differences in Tree View** → Update the LiveSync Tree View for the selected folder.  
-
-📷 **Example: LiveSync Explorer Commands**  
-![LiveSync Explorer Commands](https://github.com/a-gior/LiveSync/blob/main/documentation/screenshots/explorers_commands.png)
+LiveSync integrates with **VS Code's Explorer** so you can sync files and folders directly — no need to open the Tree View.
 
 ---
 
-💡 **Tip:** These commands are also available in the **LiveSync Tree View**, where you can see the full sync status of your files.
+## 📌 Available Commands
 
-That’s it! Now you can manage your sync directly from the Explorer with just a right-click. 🚀
+Right-click any file or folder in the **Explorer** to access LiveSync commands.
+
+### File actions
+
+| Command | Description |
+|---|---|
+| **Upload** | Send the local file to the remote server |
+| **Download** | Fetch the remote file and replace the local one |
+| **Show Diff** | Open a side-by-side comparison of local vs. remote |
+
+Upload and download respect your `actionOnUpload` / `actionOnDownload` settings — if those use `check&`, a conflict check runs first.
+
+### Folder actions
+
+| Command | Description |
+|---|---|
+| **Upload Folder** | Upload all files in the folder to the remote |
+| **Download Folder** | Download all remote files in the folder |
+
+---
+
+## 💡 Tip
+
+These commands are also available in the **LiveSync Tree View**, where you can see the full sync status of every file before acting on it.
+
+---
+
+## 🔗 Related Pages
+
+- [📂 Using the Tree View](https://github.com/a-gior/LiveSync/wiki/%F0%9F%93%82-Using-the-Tree-View)
+- [⚡ Event Handling & Sync Configuration](https://github.com/a-gior/LiveSync/wiki/%E2%9A%A1Event-Handling-&-Sync-Configuration)
