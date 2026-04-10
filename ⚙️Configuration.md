@@ -1,5 +1,3 @@
-# ⚙️ Configuration
-
 Before using LiveSync, you need to configure it with your remote server details and define how sync events behave.
 
 ---
