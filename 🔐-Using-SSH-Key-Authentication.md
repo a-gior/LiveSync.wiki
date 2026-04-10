@@ -1,112 +1,84 @@
-LiveSync supports authentication via SSH keys, providing a secure way to connect to your remote server **without using passwords**.  
+SSH key authentication is more secure than a password and means you won't need to type credentials every time. This guide walks you through setting it up with LiveSync.
 
 ---
 
-## **How SSH Key Authentication Works**  
+## How It Works
 
-Instead of logging in with a password, SSH key authentication uses a **private key** stored on your local machine and a **public key** added to the remote server’s `authorized_keys` file.  
-
----
-
-## **Steps to Set Up SSH Key Authentication**  
-
-### **1️⃣ Generate an SSH Key (If You Don’t Have One)**  
-
-Run the following command in your terminal or command prompt to generate an SSH key pair:  
-
-```sh  
-ssh-keygen -t rsa -b 4096 -C "your-email@example.com"  
-``` 
-
-- It will prompt you for a file name to save the key (`id_rsa` by default).  
-- Press **Enter** to accept the default location:  
-  - **Linux/macOS:** `~/.ssh/id_rsa`  
-  - **Windows:** `C:\Users\YourUser\.ssh\id_rsa`  
-- If prompted, you can set a **passphrase** for extra security (optional).  
+You generate a key **pair**: a private key that stays on your machine and a public key that you put on the remote server. When LiveSync connects, the server verifies your private key against the stored public key — no password needed.
 
 ---
 
-### **2️⃣ Add the Public Key to Your Remote Server**  
+## Step 1: Generate an SSH Key Pair
 
-Once the key is generated, copy the **public key** (`id_rsa.pub`) to the remote server’s `authorized_keys` file:  
+If you don't already have one, generate a key pair:
 
-#### **Automatic Method** (Linux/macOS):  
+```bash
+ssh-keygen -t rsa -b 4096
+```
 
-Run the following command to automatically add your key to the remote server (replace `your-user` and `your-server.com`):  
+When prompted, you can press Enter to accept the default location:
+- **Linux/macOS:** `~/.ssh/id_rsa`
+- **Windows:** `C:\Users\YourUser\.ssh\id_rsa`
 
-```sh  
-ssh-copy-id your-user@your-server.com  
-``` 
-
-#### **Manual Method** (If `ssh-copy-id` is not available):  
-
-1. Copy your public key manually:  
-
-    ```sh  
-    cat ~/.ssh/id_rsa.pub  
-    ``` 
-
-2. Connect to your server:  
-
-    ```sh  
-    ssh your-user@your-server.com  
-    ```  
-
-3. Open the `authorized_keys` file:  
-
-    ```sh  
-    mkdir -p ~/.ssh && nano ~/.ssh/authorized_keys  
-    ```  
-
-4. Paste the contents of your `id_rsa.pub` file inside and save.
-
-5. Ensure the correct permissions are set:  
-
-    ```sh  
-    chmod 600 ~/.ssh/authorized_keys  
-    chmod 700 ~/.ssh  
-    ``` 
+You can optionally set a **passphrase** for extra security. If you do, you'll need to enter it in LiveSync's config.
 
 ---
 
-### **3️⃣ Configure LiveSync to Use Your Private Key**  
+## Step 2: Add the Public Key to the Remote Server
 
-Now, in LiveSync, set the path to your **private key** (`id_rsa`) in your settings.  
+### Automatic (Linux/macOS)
 
-#### **Option 1: Use the Configuration Panel**
-1. Open the **LiveSync Configuration Panel** (`Ctrl+Shift+P` → LiveSync: Open Configuration Panel).  
-2. Set **Authentication Method** to `auth-sshKey`.  
-3. Enter the **Private Key Path** (you can use `~` as a shortcut for your user directory).  
-4. (Optional) Enter the **Passphrase** if your key is encrypted.  
-5. Click **Save**.  
+```bash
+ssh-copy-id your-username@your.server.com
+```
 
-#### **Option 2: Manually Edit `.vscode/settings.json`**  
+### Manual
 
-Alternatively, open `.vscode/settings.json` and add the following:  
+1. Copy the contents of `~/.ssh/id_rsa.pub` (or your `.pub` file).
+2. On the remote server, open (or create) `~/.ssh/authorized_keys`.
+3. Paste the public key as a new line.
+4. Make sure the permissions are correct:
 
-```json  
+```bash
+chmod 700 ~/.ssh
+chmod 600 ~/.ssh/authorized_keys
+```
+
+---
+
+## Step 3: Configure LiveSync
+
+### Via the Configuration Panel
+
+1. Open the Command Palette → **LiveSync: Configure Workspace**.
+2. Set **Auth Method** to **SSH Key**.
+3. Fill in the **Private Key Path** (e.g., `/home/you/.ssh/id_rsa` or `C:\Users\You\.ssh\id_rsa`).
+4. If your key has a passphrase, fill in the **Passphrase** field.
+5. Click **Save**.
+
+### Via `.vscode/livesync.json`
+
+```json
 {
-  "LiveSync.hostname": "your.remote.server",
-  "LiveSync.port": 22,
-  "LiveSync.username": "your-username",
-  "LiveSync.authMethod": "auth-sshKey",
-  "LiveSync.privateKeyPath": "~/.ssh/id_rsa",
-  "LiveSync.passphrase": ""
+  "hostname": "your.server.com",
+  "port": 22,
+  "username": "your-username",
+  "password": "",
+  "privateKeyPath": "/home/you/.ssh/id_rsa",
+  "passphrase": "",
+  "remotePath": "/remote/path"
 }
-``` 
+```
 
 ---
 
-## ✅ **Testing the Connection**  
+## Step 4: Test the Connection
 
-Once configured, test the connection by running:  
-
-```sh  
-ssh -i ~/.ssh/id_rsa your-user@your-server.com  
-```  
-
-or using **LiveSync: Test Connection** in the Command Palette (`Ctrl+Shift+P`).
+Click **Test Connection** in the Configuration Panel (or run `LiveSync: Test Connection` from the Command Palette) to verify everything is working before you start syncing.
 
 ---
 
-Now, LiveSync will authenticate with your **SSH private key** instead of requiring a password every time you connect! 🎉
+## 🔗 Next Steps
+
+- [⚙️ Configuration](https://github.com/a-gior/LiveSync/wiki/%E2%9A%99%EF%B8%8FConfiguration)
+- [⚡ Event Handling & Sync Configuration](https://github.com/a-gior/LiveSync/wiki/%E2%9A%A1Event-Handling-&-Sync-Configuration)
