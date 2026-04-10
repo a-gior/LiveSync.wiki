@@ -1,5 +1,3 @@
-# 🛠️ Installation
-
 LiveSync is a VS Code extension. The simplest way to get it is directly from the VS Code Marketplace.
 
 ---
